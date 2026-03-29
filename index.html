@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recomendaciones Tech & Gaming</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Mis Recomendaciones</h1>
+        <button id="openModalBtn" class="btn-primary">Nueva Recomendación</button>
+    </header>
+
+    <main id="recommendationsGrid" class="grid-container">
+        </main>
+
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <h2>Agregar Recomendación</h2>
+            <form id="recommendationForm">
+                <input type="text" id="title" placeholder="Título (ej. Unity, C#, Elden Ring)" required>
+                <textarea id="description" placeholder="¿Por qué lo recomiendas?" required></textarea>
+                <input type="url" id="imageUrl" placeholder="URL de la imagen" required>
+                <div class="modal-actions">
+                    <button type="button" id="closeModalBtn" class="btn-secondary">Cancelar</button>
+                    <button type="submit" class="btn-primary">Guardar</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
